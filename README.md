@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
-  <img src="assets/hero.webp" alt="Mohamed Hosni, software engineer at 404 Legend" width="100%">
+  <img src="assets/hero-404.webp" alt="Mohamed Hosni, software engineer at 404 Legend" width="100%">
 </picture>
 
 I build software that people run their work on: payroll for factories, attendance for tutors, and online stores for local shops. Most of it is Arabic-first, for businesses in Egypt.
