@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
-  <img src="assets/hero-404.webp" alt="Mohamed Hosni, software engineer at 404 Legend" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-ceo-still.webp">
+  <img src="assets/hero-ceo.webp" alt="Mohamed Hosni, CEO of 404 Legend" width="100%">
 </picture>
 
-I build software that people run their work on: payroll for factories, attendance for tutors, and online stores for local shops. Most of it is Arabic-first, for businesses in Egypt.
+I run 404 Legend, a software studio in Egypt. We build software that people run their work on: payroll for factories, attendance for tutors, and online stores for local shops. Most of it is Arabic-first.
 
 [404legend.space](https://404legend.space) · [LinkedIn](https://www.linkedin.com/company/146294985) · [info@404legend.space](mailto:info@404legend.space)
 
@@ -36,7 +36,7 @@ I build software that people run their work on: payroll for factories, attendanc
   </tr>
 </table>
 
-## Tools I use
+## Tools we use
 
 <p>
   <img src="assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" height="36">&nbsp;&nbsp;
